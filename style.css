@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+  height: 900px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: aquamarine;
+}
+.container {
+ position: relative;
+  width: 500px;
+  height: 500px;
+  background-color: wheat;
+  
+}
+.box {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  ;
+}
+.blue   {
+     background: blue; 
+     top: 0; 
+     left: 0; 
+     animation: B-blue 4s infinite;
+}
+.green  { 
+    background: green; 
+    top: 0;
+     right: 0; 
+     animation: B-green 4s infinite; 
+    }
+.red    { 
+        background: red; 
+        bottom: 0; 
+        left: 0; 
+        animation: B-red 4s infinite; 
+    }
+ .yellow { 
+        background: yellow; 
+        bottom: 0; 
+        right: 0; 
+        animation: B-yellow 4s infinite; 
+    }
+@keyframes B-blue {
+     0%{ 
+        transform: translate(0, 0); 
+    }
+  25%{
+     transform: translate(380px, 0); 
+    }
+  50%{
+     transform: translate(380px, 380px); 
+    }
+  75%{
+     transform: translate(0, 380px); 
+    }
+  100%{ 
+    transform: translate(0, 0); 
+}
+}
+@keyframes B-green {
+     0%{
+         transform: translate(0, 0); 
+        }
+  25%{ 
+    transform: translate(0px, 380px); 
+}
+  50%{ 
+    transform: translate(-380px, 380px);
+ }
+  75%{
+     transform: translate(-380px, 0);
+     }
+  100%{ 
+    transform: translate(0, 0);
+ }
+}
+@keyframes B-red {
+     0%{ 
+        transform: translate(0, 0); 
+    }
+  25%{
+     transform: translate(0, -380px);
+     }
+  50%{ 
+    transform: translate(380px, -380px); 
+}
+  75%{ 
+    transform: translate(380px, 0);
+ }
+  100%{ 
+    transform: translate(0, 0);
+ }
+}
+@keyframes B-yellow {
+     0%{ 
+        transform: translate(0, 0); 
+    }
+  25%{
+     transform: translate(-380px, 0);
+     }
+  50%{ 
+    transform: translate(-380px, -380px);
+ }
+  75%{ 
+    transform: translate(0, -380px);
+ }
+  100%{
+     transform: translate(0, 0); 
+    }
+}   
